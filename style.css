@@ -1,0 +1,594 @@
+/* ===== RESET & VARIÁVEIS ===== */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Montserrat:wght@400;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+   
+}
+
+:root {
+    --cor-principal: #DA291C;
+    --cor-clara: #ddd4bb;
+    --cor-verde: #046A38;
+    --cor-azul: #003DA5;
+    --cor-preto: #0a0a0a;
+    --cor-dourado: rgb(234, 199, 0);
+    --cor-dourado-escuro: #C8A96B;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--cor-preto);
+    color: var(--cor-clara);
+}
+
+a {
+    text-decoration: none;
+    color: var(--cor-clara);
+}
+
+/* ===== HEADER ===== */
+header.cabecalho {
+    background-color: var(--cor-principal);
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    border-bottom: 2px solid var(--cor-dourado);
+    border-top: 2px solid var(--cor-dourado);
+}
+
+.logo a {
+    color: var(--cor-dourado);
+    font-size: 2rem;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.menu a {
+    color: var(--cor-clara);
+    font-size: 1.3rem;
+    font-weight: 600;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.menu a:hover {
+    color: var(--cor-dourado);
+    text-decoration: underline;
+    transform: translateY(-2px);
+}
+
+/* ===== SEÇÃO DESTAQUE ===== */
+#destaque {
+    min-height: 100vh;
+    padding: 100px 8% 60px;
+    background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url("assets/bandeira-de-portugal.avif") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.destaque-interno {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Coluna esquerda: imagem */
+.destaque-esquerda {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    flex: 0 0 auto;
+}
+
+.destaque-img-box {
+    width: 420px;
+    height: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid var(--cor-dourado-escuro);
+    background-color: var(--cor-principal);
+}
+
+.destaque-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Coluna direita: texto + botão */
+.destaque-direita {
+    flex: 1;
+    background: rgba(0,0,0,0.45);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    padding: 36px 40px;
+    backdrop-filter: blur(8px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.destaque-direita h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--cor-dourado);
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.destaque-direita p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: var(--cor-clara);
+    text-align: center;
+}
+
+/* Botão */
+.btn {
+    display: inline-block;
+    background-color: var(--cor-verde);
+    color: white;
+    padding: 12px 32px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-top: 28px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+    background-color: #05894a;
+    transform: translateY(-3px) scale(1.05);
+}
+
+/* ===== SEÇÃO SOBRE ===== */
+#sobre {
+    min-height: 100vh;
+    padding: 20px ;
+    background-color: var(--cor-preto);
+    border-top: 2px solid var(--cor-dourado-escuro);
+}
+
+.sobre {
+    display: flex;
+    gap: 40px;
+    align-items: stretch;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.sobre-card {
+    flex: 1;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--cor-dourado-escuro);
+    border-radius: 16px;
+    padding: 36px 32px;
+    margin-top: 15%;
+}
+
+.sobre-card h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--cor-dourado);
+    margin-bottom: 16px;
+}
+
+.sobre-card p {
+    font-size: 1rem;
+    line-height: 1.75;
+    margin-bottom: 10px;
+    color: var(--cor-clara);
+}
+
+.mapa-card {
+    flex: 1;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--cor-dourado-escuro);
+    border-radius: 16px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 15%;
+}
+
+.mapa-card h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--cor-dourado);
+    text-align: center;
+}
+
+.mapa-placeholder {
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+    min-height: 220px;
+    background-color: rgba(255,255,255,0.04);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.mapa-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ===== SEÇÃO FUTEBOL ===== */
+#futebol {
+    min-height: 100vh;
+    padding: 100px 5% 20px 5%;
+    background-color: var(--cor-principal);
+    border-top: 3px solid var(--cor-dourado);
+}
+
+#futebol h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.8rem;
+    color: var(--cor-dourado);
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Bloco: escalação + jogadores */
+.card-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin: 0 auto 60px;
+}
+
+
+
+.jogadores-grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+
+.jogador-card{
+    position: relative;
+    width: 30%;
+    height: 400px;
+
+    background-color: rgba(0,0,0,0.45);
+    border: 1px solid var(--cor-dourado-escuro);
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+}
+.jogador-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5), 0 0 14px rgba(215,174,92,0.25);
+    border-color: var(--cor-dourado);
+}
+
+.jogador-card figure{
+    flex: 1;
+    overflow: hidden;
+}
+
+.jogador-card figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+
+.jogador-card:hover figure img {
+    transform: scale(1.05);
+}
+.numero{
+    position: absolute;
+    z-index: 30;
+    top: 12px;
+    right: 12px;
+
+    width: 42px;
+    height: 42px;
+    
+    background-color: var(--cor-principal);
+    color: var(--cor-dourado);
+
+    border: 2px solid var(--cor-dourado-escuro);
+    border-radius: 50%;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}   
+
+.jogador-card h4 {
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(0,0,0,0.35);
+
+    font-family: 'Cinzel', serif;
+    font-size: 1.2rem;
+    color: var(--cor-dourado);
+}
+.jogador-card h5 {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(0,0,0,0.35);
+
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    color: var(--cor-dourado);
+}
+
+
+/* ===== SEÇÃO IDOLOS ===== */
+#idolos{
+    min-height: 100vh;
+    padding: 80px 5%;
+    background-color: var(--cor-verde );
+    border-top: 2px solid var(--cor-dourado-escuro);
+}
+
+#idolos h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--cor-dourado);
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+.idolos-container {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 0 auto;
+}
+
+.idolos-card {
+    width: 300px;
+    border-radius: 16px;
+    border: 1px solid var(--cor-dourado-escuro);
+    background-color: #00000065;
+    overflow: hidden;
+    padding: 0;
+}
+.idolos-card figure {
+    width: 100%;
+    height: 250px;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.idolos-card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.idolos-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.4), 0 0 18px rgba(215,174,92,0.18);
+}
+
+.idolos-card h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    color: var(--cor-dourado);
+    margin-bottom: 12px;
+    padding: 5px 0 0 20px;
+    
+}
+
+.idolos-card p {
+    color: var(--cor-clara);
+    font-size: 0.95rem;
+    line-height: 1.65;
+    padding: 0 20px;
+}
+
+/* ===== SEÇÃO TURISMO ===== */
+#turismo {
+    min-height: 50vh;
+    padding: 100px 8%;
+
+     background:
+        linear-gradient(
+            rgba(0,0,0,0.65),
+            rgba(0,0,0,0.65)
+        ),
+        url("assets/fundo-turismo.jfif");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    border-top: 3px solid var(--cor-dourado);
+}
+
+#turismo h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--cor-dourado );
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.turismo-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin: 0 auto 60px;
+
+}
+
+
+.turismo-card{
+    position: relative;
+    width: 30%;
+    height: 400px;
+
+
+    background: rgba(0,0,0,0.35);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--cor-dourado-escuro);
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.turismo-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5), 0 0 14px rgba(215,174,92,0.25);
+    border-color: var(--cor-dourado);
+}
+
+.turismo-card figure{
+    flex: 1;
+    overflow: hidden;
+}
+
+.turismo-card figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+
+.turismo-card:hover figure img {
+    transform: scale(1.05);
+}   
+.turismo-card h2 {
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(0,0,0,0.35);
+
+    font-family: 'Cinzel', serif;
+    font-size: 1.2rem;
+    color: var(--cor-dourado);
+}
+.turismo-card p{
+    padding-left: 10px;
+    padding-bottom:15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(0,0,0,0.35);
+
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    color: var(--cor-dourado);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #0a0a0a;
+    border-top: 2px solid var(--cor-dourado-escuro);
+    text-align: center;
+    padding: 24px 8%;
+    color: var(--cor-clara);
+    font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 900px) {
+    .destaque-inner,
+    .sobre-inner,
+    .futebol-bloco {
+        flex-direction: column;
+    }
+
+    .destaque-img-box {
+        width: 100%;
+        height: 200px;
+    }
+
+    .escalacao-box,
+    .conquistas-box {
+        flex: none;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .jogadores-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .idolos-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .menu {
+        gap: 12px;
+    }
+    .menu a {
+        font-size: 0.85rem;
+    }
+
+    .jogadores-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .idolos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #futebol > h1,
+    #curiosidades h1,
+    #turismo h1 {
+        font-size: 1.8rem;
+    }
+}
